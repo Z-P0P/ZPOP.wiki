@@ -6,3 +6,11 @@ TIME_CONST.getElapsedTime(date);
 
 ## 뷰단에서 날짜 포맷 변경하기
 타임리프 문법입니다. [여기를 누르시오](https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf.html#dates)
+
+## `<span>` 과 `<span>` 사이 공백 없애기
+html코드에서 <span>태그를 개행을 통해 위아래 연속으로 작성하면 그 개행문자만큼의 공간이 실화면에서 띄어져 나와 보기가 좋지않게 된다. 그럴때는 여백을 없애고싶은 곳에
+아래와 같이 주석처리를 하면 됨.
+`
+<span>블라블라</span><!--
+--><span>블라블라블라</span>
+`
