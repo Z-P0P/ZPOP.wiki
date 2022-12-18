@@ -15,3 +15,12 @@ html소스코드에서 `<span>`태그 작성시 에디터 개행을 통해 위�
 `<span>블라블라</span><!-- `
 
 `--><span>블라블라블라</span>`
+
+## 가끔 뜨는 톰캣 에러
+톰캣(스프링 부트 포함)을 오래 켜두면 가끔 아래와 같은 오류가 뜨는데 톰캣 자체는 정상작동을 유지한다.
+
+![image](https://user-images.githubusercontent.com/117254352/208280646-8aca9400-a423-448d-a89a-eae11514ce8e.png)
+
+이 오류는 서버에 https가 적용이 안되어있는데 브라우저가 https로 request를 보내서 일어나는 일이므로 무시해도 됨.
+
+[스택오버플로우 참고](https://stackoverflow.com/questions/42218237/tomcat-java-lang-illegalargumentexception-invalid-character-found-in-method-na)
