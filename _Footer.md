@@ -24,3 +24,9 @@ html소스코드에서 `<span>`태그 작성시 에디터 개행을 통해 위�
 이 오류는 서버에 https가 적용이 안되어있는데 브라우저가 https로 request를 보내서 일어나는 일이므로 무시해도 됨.
 
 [스택오버플로우 참고](https://stackoverflow.com/questions/42218237/tomcat-java-lang-illegalargumentexception-invalid-character-found-in-method-na)
+
+## 타임리프 삽입문 안에서 문자열 연결방법
+
+`
+ th:text="'댓글 ' + ${countOfComment}+' 개'"
+`
