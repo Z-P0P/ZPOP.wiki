@@ -2,7 +2,7 @@
 서버사이드에서 comment 작성시간 구현을 위해 검색을 통해 간단한 로직을 찾아서 우리 프로젝트의 자바 소스코드에 넣었습니다. com.zpop.web.utils패키지에 넣어두었으니 필요할때 사용하세요. static 메소드이므로 객체생성없이 System.out.print처럼 사용하면 됩니다.
 
 `
-elapsedTimeCalculator.getElapsedTime(date);
+ElapsedTimeCalculator.getElapsedTime(date);
 `
 
 ## 뷰단에서 날짜 포맷 변경하기
