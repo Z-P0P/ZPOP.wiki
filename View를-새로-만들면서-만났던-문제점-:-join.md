@@ -29,7 +29,13 @@ figma에 작성한대로 내가 참여한 모임 페이지를 구현하기 위�
 
 
 처음에는 내가 참여한 모임 페이지에서 기본적으로 보이는 리스트는 메인화면에서 사용하는 MeetingThumb뷰와 동일하고
-참여테이블만 join 시켜주면 생각하고 테스트를 진행했었다.
+참여 테이블만 join 시켜주면 생각하고 테스트를 진행했었다.
+
+그런데 meetingThumb view를 기준으로 새로운 view를 만드려고 하니 여러가지 문제점이 있었다. 
+
+첫번째로 
+![image](https://user-images.githubusercontent.com/112043767/208886236-e8dc1d2d-792a-4b1e-a176-17be12f7e360.png)
+
 
 
 
