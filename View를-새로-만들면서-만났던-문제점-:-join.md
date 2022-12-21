@@ -33,8 +33,15 @@ figma에 작성한대로 내가 참여한 모임 페이지를 구현하기 위�
 
 그런데 meetingThumb view를 기준으로 새로운 view를 만드려고 하니 여러가지 문제점이 있었다. 
 
-첫번째로 
-![image](https://user-images.githubusercontent.com/112043767/208886236-e8dc1d2d-792a-4b1e-a176-17be12f7e360.png)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/112043767/208886236-e8dc1d2d-792a-4b1e-a176-17be12f7e360.png" width="60%" >
+</p>
+
+첫번째로 실제 모임 테이블에 있는 레코드 갯수만큼 불러오기가 안된다는 점이었다.
+그도 당연할 것이 meetingthumb 이 기준이되기 때문에 이 칼럼에 일치하는 행만 join 되서 생기는 문제였다 😓
+
+애초에 참여를 기준으로 하여 새로운 view를 만들어주는 것이 옳았다
 
 
 
